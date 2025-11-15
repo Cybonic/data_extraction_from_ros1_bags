@@ -1,0 +1,18 @@
+# ROS dependencies
+rosbag
+rospkg
+rospy
+sensor_msgs
+
+# Cryptography (required by rosbag)
+pycryptodome>=3.9.0
+
+# Data processing
+numpy>=1.19.0
+pandas>=1.2.0
+
+# Optional: for visualization and analysis
+matplotlib>=3.3.0
+
+# Geospatial (for CompareResult.py)
+pyproj>=3.0.0

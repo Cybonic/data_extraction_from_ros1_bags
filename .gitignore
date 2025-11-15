@@ -1,0 +1,11 @@
+*.png
+*.bin
+*.npy
+*.csv
+*.log
+*.bag
+*.pcd
+__pycache__/
+*.pyc
+.env
+venv/
