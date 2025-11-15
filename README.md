@@ -1,6 +1,4 @@
 
-
-
 ## Installation 
 conda create -n ros_extract python=3.8
 conda activate ros_extract
