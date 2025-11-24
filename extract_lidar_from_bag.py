@@ -68,7 +68,7 @@ def extract_lidar_to_kitti(bag_path, lidar_topic, output_dir, max_messages=None,
             
             # Extract header information
             header_seq = msg.header.seq if hasattr(msg.header, 'seq') else count
-            header_stamp = msg.header.stamp.to_sec()
+            header_stamp = int(msg.header.stamp.secs * 1e9 + msg.header.stamp.nsecs) # Nanoseconds
             frame_id = msg.header.frame_id
             bag_time = t.to_sec()
             
